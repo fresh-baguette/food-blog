@@ -1,0 +1,26 @@
+    <article class="recipe-card" data-category="Dessert">
+     <a href="recipes/moczka.html">
+      <img alt="Moczka with dried figs, pistachios and rose petals" src="assets/images/moczka-rybnik.jpg"/>
+      <p class="card-category">Dessert</p>
+      <h3>Moczka</h3>
+      <p>In Rybnik every household has its own secret recipe. Mine starts with a saucepan of chocolate-coated gingerbread.</p>
+      <div class="card-meta">
+       <span>24 December 2026</span>
+       <span>Silesia</span>
+      </div>
+     </a>
+    </article>
+
+
+    <article class="recipe-card" data-category="Dessert">
+     <a href="recipes/christmas-log.html">
+      <img alt="A spiral of vanilla sponge and chocolate cream beneath ridges of dark ganache" src="assets/images/wigilia-log-step-6.jpg"/>
+      <p class="card-category">Dessert</p>
+      <h3>Christmas Log Cake</h3>
+      <p>A thin vanilla sponge rolled with orange-scented chocolate cream. A fork does the trick for the ganache bark.</p>
+      <div class="card-meta">
+       <span>24 December 2026</span>
+       <span>Whole-egg sponge</span>
+      </div>
+     </a>
+    </article>

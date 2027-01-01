@@ -9,6 +9,38 @@
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Libre+Caslon+Display&amp;display=swap" rel="stylesheet"/>
     <link href="../styles.css" rel="stylesheet"/>
+    <style>
+      .recipe-page .recipe-layout {
+        display: grid;
+        grid-template-columns: 40% minmax(0, 1fr);
+        align-items: start;
+      }
+
+      .recipe-layout > .recipe-hero,
+      .recipe-layout > .recipe-copy {
+        width: 100%;
+        min-width: 0;
+        max-width: none;
+      }
+
+      .recipe-layout .recipe-hero img {
+        display: block;
+        width: 100%;
+        height: auto;
+        max-height: none;
+        aspect-ratio: auto;
+      }
+
+      @media (max-width: 800px) {
+        .recipe-page .recipe-layout {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .recipe-layout > .recipe-hero {
+          position: static;
+        }
+      }
+    </style>
   </head>
   <body>
     <header class="site-header">
@@ -44,6 +76,11 @@
           <img src="../assets/images/moczka-rybnik.jpg" loading="eager" fetchpriority="high"
                alt="Dark, glossy moczka dressed with sliced dried figs, cashews, pistachios, citrus zest and dried rose petals"
                width="1536" height="1152" style="display:block;width:100%;height:auto"/>
+          <div class="media-gallery">
+            <img src="../assets/images/wigilia-piernik.jpg"
+                 alt="Pieces of gingerbread softening in bubbling water in a saucepan"
+                 width="1536" height="1152" loading="lazy" style="display:block;width:100%;height:auto"/>
+          </div>
         </div>
         <div class="recipe-copy">
           <section class="section">
@@ -53,9 +90,6 @@
               small pieces. I heartily recommend the chocolate-coated
               Katarzynki you see here.
             </p>
-            <img src="../assets/images/wigilia-katarzynki.jpg"
-                 alt="Chocolate-coated Katarzynki sliced and diced on a wooden board"
-                 width="1536" height="1152" loading="lazy" style="display:block;width:100%;height:auto"/>
             <p>
               Put the pieces in a saucepan with enough water to cover them.
               Bring to the boil and simmer, stirring occasionally, until the
@@ -63,9 +97,6 @@
               the soft crumbs through with the back of a spoon to get a
               smooth base.
             </p>
-            <img src="../assets/images/wigilia-piernik.jpg"
-                 alt="Pieces of gingerbread softening in bubbling water in a saucepan"
-                 width="1536" height="1152" loading="lazy" style="display:block;width:100%;height:auto"/>
           </section>
           <section class="section">
             <h2>Now let your tongue take over</h2>

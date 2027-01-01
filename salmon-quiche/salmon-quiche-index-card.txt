@@ -1,0 +1,12 @@
+    <article class="recipe-card" data-category="Breakfast Main">
+      <a href="recipes/salmon-quiche.html">
+        <img src="assets/images/salmon-quiche-6.jpg" alt="A golden smoked salmon quiche on parchment"/>
+        <p class="card-category">Breakfast</p>
+        <h3>Smoked Salmon &amp; Spinach Quiches</h3>
+        <p>Two little skillets, crisp wholemeal pastry and a well-browned cheddar and Parmigiano topping.</p>
+        <div class="card-meta">
+          <span>2 quiches</span>
+          <span>6-inch skillets</span>
+        </div>
+      </a>
+    </article>
